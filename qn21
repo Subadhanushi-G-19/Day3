@@ -1,0 +1,28 @@
+import java.util.Scanner;
+public class TieredDiscountCalculator {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter the bill amount: ");
+        double billAmount = scanner.nextDouble();
+        if (billAmount < 0) {
+            System.out.println("Bill amount cannot be negative.");
+            scanner.close();
+            return;
+        }
+        double discountRate;
+        if (billAmount < 1000) {
+            discountRate = 0.0; 
+        } else if (billAmount < 5000) {
+            discountRate = 0.05;  
+        } else if (billAmount < 10000) {
+            discountRate = 0.10;  
+        } else {
+            discountRate = 0.15; 
+        }
+        double discountAmount = billAmount * discountRate;
+        double finalAmount = billAmount - discountAmount;
+        System.out.printf("Original Bill: %.2f%n", billAmount);
+        System.out.printf("Discount (%.0f%%): -%.2f%n", discountRate * 100, discountAmount);
+        System.out.printf("Final Payable Amount: %.2f%n", finalAmount);
+    }
+}
