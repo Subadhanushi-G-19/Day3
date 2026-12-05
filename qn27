@@ -1,0 +1,21 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a>=0&&a<=100){
+            System.out.println("free");
+        }
+        else if(a>=101&&a<=300){
+            int bill=a*5;
+            System.out.println(bill);
+        }
+        else if(a>=301&&a<=500){
+            int bill=a*10;
+            System.out.println(bill);
+        }
+        else{
+            System.out.println("apply surcharge");
+        }
+    }
+}
