@@ -1,0 +1,14 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int pin=1234;
+        int a=sc.nextInt();
+        if(a==pin){
+        System.out.println("Allow to withdraw");
+        }
+        else{
+            System.out.println(" not Allow to withdraw");
+        }
+    }
+}
